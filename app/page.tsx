@@ -67,12 +67,6 @@ export default function Home() {
           >
             LinkedIn
           </a>
-          <a
-            href="mailto:cameron.compton6@gmail.com"
-            className="text-black underline underline-offset-4 hover:text-zinc-600 dark:text-zinc-50 dark:hover:text-zinc-300"
-          >
-            Email
-          </a>
         </div>
       </main>
     </div>
