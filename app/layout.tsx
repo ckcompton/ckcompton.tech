@@ -14,7 +14,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Cameron Compton",
-  description: "Personal website of Cameron Compton",
+  description:
+    "Cameron Compton — Senior Solutions Engineer with experience in AI evaluation, prompt engineering, software automation, solution architecture, and cybersecurity compliance.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
